@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "download_url": "https://luoh3611-byte.github.io/horizon-news-feed/downloads/Huanxun-v1.3.apk",
-  "sha256": "23f72d61ee4f8e9c71623111aff10cd2ca444d2aca717ce7713d60b0294ca797",
-  "notes": "新增应用内自动更新；全新“寰讯”名称与雷达地平线图标；优化四个新闻分类的阅读体验。"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "download_url": "https://luoh3611-byte.github.io/horizon-news-feed/downloads/YoudianDongxi-v1.4.apk",
+  "sha256": "8cf150a60f166cd95e1b67d7fd17da00873b504c9491f16299c4acec23b72a53",
+  "notes": "全新“有点东西”名称与亮橙火花图标；四个分类改为独立名额并降低评分门槛；新闻更丰富。"
 }

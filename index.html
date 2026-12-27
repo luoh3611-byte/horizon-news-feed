@@ -3,24 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>寰讯 · 每日全球新闻雷达</title>
+  <meta name="theme-color" content="#f4512c">
+  <title>有点东西 · 每天刷到点真东西</title>
   <style>
-    body{margin:0;background:#f3f6fa;color:#132238;font:16px/1.7 system-ui,sans-serif}
-    main{max-width:720px;margin:12vh auto;padding:32px;border-radius:24px;background:#fff;box-shadow:0 18px 50px #16324f18}
-    h1{margin:0 0 8px;font-size:30px}p{color:#58677b}
-    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-    a{display:inline-block;padding:11px 17px;border-radius:12px;background:#0f766e;color:#fff;text-decoration:none;font-weight:700}
-    a.secondary{background:#e7f4f2;color:#0b5f59}
+    :root{--ink:#171717;--paper:#fff9f2;--orange:#f4512c;--cream:#fff2df}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"MiSans","Microsoft YaHei",sans-serif}
+    .glow{position:fixed;inset:-20vh -15vw auto auto;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,#ffb33066,transparent 68%);pointer-events:none}
+    main{position:relative;max-width:760px;margin:10vh auto 10vh;padding:clamp(26px,6vw,54px);border:2px solid var(--ink);border-radius:32px;background:#fff;box-shadow:10px 10px 0 var(--ink)}
+    .brand{display:flex;align-items:center;gap:13px;font-weight:850;letter-spacing:.5px}
+    .mark{display:grid;place-items:center;width:52px;height:52px;border-radius:17px;background:linear-gradient(145deg,#ff9a1f,#f43f2a);box-shadow:3px 3px 0 var(--ink)}
+    .mark svg{width:34px;height:34px}
+    .kicker{display:inline-block;margin-top:34px;padding:5px 11px;border-radius:999px;background:var(--cream);color:#b33116;font-size:13px;font-weight:800;letter-spacing:1px}
+    h1{margin:10px 0 8px;font-size:clamp(48px,11vw,82px);line-height:1.05;letter-spacing:-4px}
+    .lead{max-width:590px;margin:18px 0 0;color:#56524f;font-size:clamp(17px,2.7vw,21px)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .chip{padding:6px 11px;border:1px solid #e9dfd4;border-radius:999px;color:#6a625d;font-size:13px;font-weight:700}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    a{display:inline-block;padding:13px 19px;border:2px solid var(--ink);border-radius:14px;background:var(--orange);color:#fff;text-decoration:none;font-weight:850;box-shadow:4px 4px 0 var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+    a:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+    a.secondary{background:#fff;color:var(--ink)}
+    .note{margin:22px 0 0;color:#807873;font-size:13px}
+    @media(max-width:520px){main{margin:20px 14px;box-shadow:6px 6px 0 var(--ink);border-radius:25px}h1{letter-spacing:-2.5px}}
   </style>
 </head>
 <body>
+  <div class="glow" aria-hidden="true"></div>
   <main>
-    <h1>寰讯 · 每日全球新闻雷达</h1>
-    <p>寰讯会从海内外公开信息源筛选每天值得阅读的科技、财经与 AI 内容。安装安卓 App 后会自动获取最新一期，并支持应用内更新。</p>
-    <div class="actions">
-      <a href="downloads/Huanxun-v1.3.apk">下载安卓 App v1.3</a>
-      <a class="secondary" href="api/latest.json">查看最新数据</a>
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.8 18.1C18.2 15.6 17.1 14.3 14.4 13.7C17.1 13.1 18.2 11.8 18.8 9.3C19.4 11.8 20.5 13.1 23.2 13.7C20.5 14.3 19.4 15.6 18.8 18.1Z" fill="#171717"/>
+          <path d="M15.5 16.8C14.8 12.2 13.4 10 8.5 9.2C13.4 8.4 14.8 6.2 15.5 1.6C16.2 6.2 17.6 8.4 22.5 9.2C17.6 10 16.2 12.2 15.5 16.8Z" fill="#FFF7E6" transform="translate(0 4)"/>
+        </svg>
+      </span>
+      <span>有点东西</span>
     </div>
+    <span class="kicker">每天刷到点真东西</span>
+    <h1>今天的<br>好东西到了</h1>
+    <p class="lead">从海内外公开信息源里，筛出真正值得花几分钟的科技、财经和 AI 新闻。不是热搜搬运，是给信息做减法。</p>
+    <div class="chips" aria-label="内容分类">
+      <span class="chip">科技新闻</span>
+      <span class="chip">深度博客</span>
+      <span class="chip">财经新闻</span>
+      <span class="chip">AI 创作者</span>
+    </div>
+    <div class="actions">
+      <a href="downloads/YoudianDongxi-v1.4.apk">下载安卓 App v1.4</a>
+      <a class="secondary" href="api/latest.json">查看今日数据</a>
+    </div>
+    <p class="note">安装后每天自动同步；从 v1.3 起支持 App 内检查和下载更新。</p>
   </main>
 </body>
 </html>
