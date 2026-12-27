@@ -1,7 +1,9 @@
-# Horizon News Feed
+# 寰讯（Huanxun）新闻数据源
 
-Public daily digest feed for the Horizon Android application.
+“寰讯”安卓 App 使用的公开每日新闻数据源。
 
 - Latest data: `https://luoh3611-byte.github.io/horizon-news-feed/api/latest.json`
-- The feed contains only the generated news digest.
-- API keys, X cookies, proxy credentials, and local machine details are never published here.
+- App update manifest: `https://luoh3611-byte.github.io/horizon-news-feed/update.json`
+- Android releases: `https://github.com/luoh3611-byte/horizon-news-feed/releases`
+- 本仓库只包含生成后的新闻简报、更新清单和静态下载页。
+- DeepSeek Key、X Cookie、Clash 配置和本机信息不会发布到这里。

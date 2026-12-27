@@ -3,19 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Horizon 每日新闻雷达</title>
+  <title>寰讯 · 每日全球新闻雷达</title>
   <style>
     body{margin:0;background:#f3f6fa;color:#132238;font:16px/1.7 system-ui,sans-serif}
     main{max-width:720px;margin:12vh auto;padding:32px;border-radius:24px;background:#fff;box-shadow:0 18px 50px #16324f18}
     h1{margin:0 0 8px;font-size:30px}p{color:#58677b}
-    a{display:inline-block;margin-top:12px;padding:11px 17px;border-radius:12px;background:#0f766e;color:#fff;text-decoration:none;font-weight:700}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    a{display:inline-block;padding:11px 17px;border-radius:12px;background:#0f766e;color:#fff;text-decoration:none;font-weight:700}
+    a.secondary{background:#e7f4f2;color:#0b5f59}
   </style>
 </head>
 <body>
   <main>
-    <h1>Horizon 每日新闻雷达</h1>
-    <p>这里提供 Horizon 安卓 App 使用的每日精选新闻数据。安装 App 后会自动获取最新一期，无需手动访问本页面。</p>
-    <a href="api/latest.json">查看最新数据</a>
+    <h1>寰讯 · 每日全球新闻雷达</h1>
+    <p>寰讯会从海内外公开信息源筛选每天值得阅读的科技、财经与 AI 内容。安装安卓 App 后会自动获取最新一期，并支持应用内更新。</p>
+    <div class="actions">
+      <a href="https://github.com/luoh3611-byte/horizon-news-feed/releases/download/android-v1.3/Huanxun-v1.3.apk">下载安卓 App v1.3</a>
+      <a class="secondary" href="api/latest.json">查看最新数据</a>
+    </div>
   </main>
 </body>
 </html>
